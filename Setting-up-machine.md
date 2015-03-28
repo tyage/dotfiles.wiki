@@ -28,6 +28,10 @@ Add mozc to input source
 
 # Install packages
 
+```
+sudo apt-get install git tig vim
+```
+
 ## zsh
 
 ```
@@ -35,13 +39,7 @@ sudo apt-get install zsh
 chsh # set for /usr/bin/zsh
 ```
 
-## git
-
-```
-sudo apt-get install git tig
-```
-
-## rbenv
+## ruby, rbenv
 
 ```
 sudo apt-get install build-essential libssl-dev ruby rbenv
@@ -49,6 +47,10 @@ git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-bu
 rbenv install -l
 rbenv install 2.1.5
 rbenv global 2.1.5
+```
+
+```
+gem install -g bundle
 ```
 
 # dotfiles
