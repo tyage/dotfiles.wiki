@@ -28,6 +28,13 @@ Add mozc to input source
 
 # Install packages
 
+## zsh
+
+```
+sudo apt-get install zsh
+sudo chsh # set for /usr/bin/zsh
+```
+
 ## git
 
 ```
