@@ -2,6 +2,12 @@
 
 - OS: ubuntu 14.04.2
 
+# SSH Keygen
+
+```
+ssh-keygen -t RSA -c "machine name"
+```
+
 # Setup for appearance
 
 ![](http://i.gyazo.com/b72f31632bd0be5776221c43687afe84.png)
