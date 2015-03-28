@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+[Setting up Ubuntu](https://github.com/tyage/dotfiles/wiki/Setting-up-Ubuntu)
