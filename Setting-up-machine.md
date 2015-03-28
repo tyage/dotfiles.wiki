@@ -74,6 +74,13 @@ git clone git://toshia.dip.jp/mikutter.git
 bundle install --path=vendor/bundle
 ```
 
+### mikutter.desktop
+
+```
+wget https://gist.githubusercontent.com/tyage/52b8b65e6c4cc0adf1fd/raw/c9814390bb5e4c0af3dc7a36ecda3f1ccf86fc89/mikutter.desktop
+chmod +x mikutter.desktop
+```
+
 ## Atom editor
 
 <https://atom.io/>
