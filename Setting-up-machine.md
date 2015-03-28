@@ -29,13 +29,7 @@ Add mozc to input source
 # Install packages
 
 ```
-sudo apt-get install git tig vim
-```
-
-## nginx, apache2
-
-```
-sudo apt-get install nginx apache2
+sudo apt-get install git tig vim nginx apache2
 ```
 
 ## zsh
