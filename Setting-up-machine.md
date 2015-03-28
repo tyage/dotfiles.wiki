@@ -23,7 +23,7 @@ sudo apt-get install git tig
 ## rbenv
 
 ```
-sudo apt-get install ruby rbenv
+sudo apt-get install build-essential libssl-dev ruby rbenv
 git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
 rbenv install -l
 rbenv install 2.2.1
