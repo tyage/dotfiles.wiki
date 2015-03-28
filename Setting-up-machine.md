@@ -12,6 +12,10 @@ Add mozc to input source
 
 ![](http://i.gyazo.com/20c614a438d7bf0a1b92626a85d7238a.png)
 
+## Replace Caps lock to Ctrl
+
+<https://wiki.ubuntulinux.jp/UbuntuTips/Desktop/HowToSetCapsLockAsCtrl>
+
 # Install packages
 
 ## git
