@@ -50,7 +50,7 @@ rbenv global 2.1.5
 ```
 
 ```
-gem install -g bundle
+gem install bundle
 ```
 
 # dotfiles
@@ -71,5 +71,5 @@ gem install -g bundle
 
 ```
 git clone git://toshia.dip.jp/mikutter.git
-bundle install
+bundle install --path=vendor/bundle
 ```
