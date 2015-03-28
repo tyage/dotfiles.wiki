@@ -67,9 +67,13 @@ gem install bundle
 
 <https://github.com/gyazo/Gyazo-for-Linux>
 
-## mikutter
+## Mikutter
 
 ```
 git clone git://toshia.dip.jp/mikutter.git
 bundle install --path=vendor/bundle
 ```
+
+## Atom editor
+
+<https://atom.io/>
