@@ -88,3 +88,11 @@ chmod +x mikutter.desktop
 ```
 apm install emmet file-icons video-player vim-mode color-picker linter
 ```
+
+## Dropbox
+
+<https://www.dropbox.com/install>
+
+```
+sudo apt-get install python-gpgme
+```
