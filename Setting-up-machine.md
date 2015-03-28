@@ -2,6 +2,10 @@
 
 - OS: ubuntu 14.04.2
 
+# Setup for appearance
+
+![](http://i.gyazo.com/b72f31632bd0be5776221c43687afe84.png)
+
 # Setup for japanese input
 
 ```
@@ -30,8 +34,8 @@ sudo apt-get install git tig
 sudo apt-get install build-essential libssl-dev ruby rbenv
 git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
 rbenv install -l
-rbenv install 2.2.1
-rbenv global 2.2.1
+rbenv install 2.1.5
+rbenv global 2.1.5
 ```
 
 # dotfiles
@@ -47,3 +51,10 @@ rbenv global 2.2.1
 ## Gyazo
 
 <https://github.com/gyazo/Gyazo-for-Linux>
+
+## mikutter
+
+```
+git clone git://toshia.dip.jp/mikutter.git
+bundle install
+```
