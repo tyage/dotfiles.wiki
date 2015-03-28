@@ -2,9 +2,7 @@
 
 - OS: ubuntu 14.04.2
 
-# Install packages
-
-## Setup for japanese input
+# Setup for japanese input
 
 ```
 sudo apt-get install ibus-mozc
@@ -13,6 +11,34 @@ sudo apt-get install ibus-mozc
 Add mozc to input source
 
 ![](http://i.gyazo.com/20c614a438d7bf0a1b92626a85d7238a.png)
+
+# Install packages
+
+## git
+
+```
+sudo apt-get install git tig
+```
+
+## rbenv
+
+```
+sudo apt-get install ruby rbenv
+git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+rbenv install -l
+rbenv install 2.2.1
+rbenv global 2.2.1
+```
+
+# dotfiles
+
+<https://github.com/tyage/dotfiles>
+
+# Other things
+
+## Google Chrome
+
+<https://www.google.co.jp/chrome>
 
 ## Gyazo
 
