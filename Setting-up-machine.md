@@ -84,3 +84,7 @@ chmod +x mikutter.desktop
 ## Atom editor
 
 <https://atom.io/>
+
+```
+apm install emmet file-icons video-player vim-mode color-picker linter
+```
