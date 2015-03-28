@@ -32,7 +32,7 @@ Add mozc to input source
 
 ```
 sudo apt-get install zsh
-sudo chsh # set for /usr/bin/zsh
+chsh # set for /usr/bin/zsh
 ```
 
 ## git
