@@ -29,7 +29,20 @@ Add mozc to input source
 # Install packages
 
 ```
-sudo apt-get install git tig vim nginx apache2
+sudo apt-get install git tig vim
+```
+
+## nginx, apache2
+
+```
+sudo apt-get install nginx apache2
+```
+
+### Stop auto start
+
+```
+sudo update-rc.d -f nginx disable
+sudo update-rc.d -f apache2 disable
 ```
 
 ## zsh
