@@ -29,7 +29,7 @@ Add mozc to input source
 # Install packages
 
 ```
-sudo apt-get install git tig vim p7zip-full
+sudo apt-get install git tig vim p7zip-full wireshark
 ```
 
 ## nginx, apache2
@@ -92,6 +92,17 @@ bundle install --path=vendor/bundle
 ```
 wget https://gist.githubusercontent.com/tyage/52b8b65e6c4cc0adf1fd/raw/mikutter.desktop
 chmod +x mikutter.desktop
+```
+
+### plugin
+
+```
+cd ~/.mikutter/plugin
+git clone https://github.com/toshia/mikustore.git
+git clone git://github.com/toshia/mikutter-sub-parts-client.git
+git clone git://github.com/toshia/toshi_a_store.git
+git clone https://github.com/moguno/mikutter-subparts-image.git
+ln -s mikutter-subparts-image/for_3.2 sub_parts_image
 ```
 
 ## Atom editor
