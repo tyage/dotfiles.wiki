@@ -105,6 +105,126 @@ git clone https://github.com/moguno/mikutter-subparts-image.git
 ln -s mikutter-subparts-image/for_3.2 sub_parts_image
 ```
 
+### setting
+
+edit ~/.mikutter/settings/setting
+
+```
+UserConfig::shortcutkey_keybinds:
+  1:
+    :key: Return
+    :name: "投稿する"
+    :slug: :post_it
+  2:
+    :key: Tab
+    :name: "投稿ボックスにフォーカス"
+    :slug: :focus_to_postbox
+  3:
+    :key: c
+    :name: "本文をコピー"
+    :slug: :copy_description
+  4:
+    :key: a
+    :name: "全員に返信"
+    :slug: :reply_all
+  5:
+    :key: r
+    :name: "リツイート"
+    :slug: :retweet
+  6:
+    :key: s
+    :name: "ふぁぼふぁぼする"
+    :slug: :favorite
+  7:
+    :key: k
+    :name: "一つ上のメッセージを選択"
+    :slug: :select_prev
+  8:
+    :key: j
+    :name: "一つ下のメッセージを選択"
+    :slug: :select_next
+  9:
+    :key: u
+    :name: "ユーザについて"
+    :slug: :aboutuser
+  10:
+    :key: g
+    :name: "会話スレッドを表示"
+    :slug: :smartthread
+  11:
+    :key: Shift + G
+    :name: "タイムラインの一番上にジャーンプ！"
+    :slug: :timeline_scroll_to_top
+  12:
+    :key: l
+    :name: "右のペインを選択"
+    :slug: :focus_right_pane
+  13:
+    :key: h
+    :name: "左のペインを選択"
+    :slug: :focus_left_pane
+```
+
+```
+UserConfig::extract_tabs:
+- :name: ego
+  :sexp:
+  - :or
+  - - :include?
+    - :body
+    - "ちゃげ"
+  - - :include?
+    - :body
+    - "チャゲ"
+  :id: 1398793599
+  :slug: :extract_1398793599
+  :sources:
+  - :appear
+  - :update
+  - :posted
+  - :mention
+  :sound: 
+  :popup: 
+  :icon: 
+- :name: "ゆ"
+  :sexp:
+  - :or
+  - - :include?
+    - :body
+    - "ゆゆ"
+  - - :include?
+    - :body
+    - yuyushiki
+  :id: 1399124597
+  :slug: :extract_1399124597
+  :sources:
+  - :appear
+  - :mention
+  - :posted
+  - :update
+  :sound: 
+  :popup: 
+  :icon: 
+- :name: kuis
+  :sexp: 
+  :id: 1416286531
+  :slug: :extract_1416286531
+  :sources:
+  - :tyage_list_68951716
+  :sound: 
+  :popup: 
+  :icon: 
+- :name: kmc
+  :sexp: 
+  :id: 1416286548
+  :slug: :extract_1416286548
+  :sources:
+  - :t_uda_list_12961825
+  :sound: 
+  :popup: 
+  :icon: 
+```
+
 ## Atom editor
 
 <https://atom.io/>
