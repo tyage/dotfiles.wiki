@@ -19,7 +19,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 ## Install packages
 
 ```
-brew install git tig vim wireshark p7zip node wget
+brew install git tig vim wireshark p7zip node wget atom
 ```
 
 ### zsh
