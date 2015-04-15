@@ -26,8 +26,11 @@ brew install git tig vim wireshark p7zip node wget
 
 ```
 brew install zsh
-chsh # set for /usr/local/bin/zsh
 ```
+
+iTerm.app -> Preferences -> Profiles -> General -> Command -> Click on "Login shell"
+
+and change the shell to /usr/local/bin/zsh
 
 ### ruby, rbenv
 
