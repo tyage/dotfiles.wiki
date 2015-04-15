@@ -49,6 +49,12 @@ brew install caskroom/cask/brew-cask
 brew cask install gyazo skype dropbox slack dash night-owl
 ```
 
+## dotfiles
+
+```
+https://github.com/tyage/dotfiles
+```
+
 ## Misc
 
 ### Google Chrome
