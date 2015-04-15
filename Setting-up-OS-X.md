@@ -54,11 +54,15 @@ brew cask install gyazo skype dropbox slack dash night-owl virtualbox atom
 https://github.com/tyage/dotfiles
 ```
 
-### Japanese input
+## Japanese input
 
 ```
 brew cask install google-japanese-ime
 ```
+
+### Replace Caps Lock to Ctrl
+
+![](http://i.gyazo.com/badaaaae661ae7135a83b236a4dbc1da.png)
 
 ## Misc
 
