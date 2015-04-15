@@ -19,7 +19,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 ## Install packages
 
 ```
-brew install git tig vim wireshark p7zip node wget atom
+brew install git tig vim wireshark p7zip node wget
 ```
 
 ### zsh
@@ -45,7 +45,7 @@ gem install bundle
 
 ```
 brew install caskroom/cask/brew-cask
-brew cask install gyazo skype dropbox slack dash night-owl virtualbox
+brew cask install gyazo skype dropbox slack dash night-owl virtualbox atom
 ```
 
 ## dotfiles
