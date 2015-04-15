@@ -59,3 +59,10 @@ https://github.com/tyage/dotfiles
 ### Google Chrome
 
 https://www.google.co.jp/chrome
+
+### Fonts
+
+```
+brew tap caskroom/fonts
+brew cask install font-source-code-pro
+```
