@@ -70,7 +70,7 @@ gem install bundle
 
 <https://github.com/tyage/dotfiles>
 
-# Other things
+# Misc
 
 ## Google Chrome
 
