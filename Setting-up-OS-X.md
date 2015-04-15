@@ -66,6 +66,10 @@ brew cask install google-japanese-ime
 
 https://www.google.co.jp/chrome
 
+### Atom editor
+
+<https://github.com/tyage/dotfiles/wiki/Settings-for-Atom-editor>
+
 ### Fonts
 
 ```
