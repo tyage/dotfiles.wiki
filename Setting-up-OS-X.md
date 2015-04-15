@@ -54,6 +54,12 @@ brew cask install gyazo skype dropbox slack dash night-owl
 https://github.com/tyage/dotfiles
 ```
 
+### Japanese input
+
+```
+brew cask install google-japanese-ime
+```
+
 ## Misc
 
 ### Google Chrome
