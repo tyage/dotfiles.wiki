@@ -19,7 +19,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 ## Install packages
 
 ```
-brew install git tig vim wireshark p7zip node wget cask
+brew install git tig vim wireshark p7zip node wget
 ```
 
 ### zsh
@@ -35,6 +35,18 @@ chsh # set for /usr/local/bin/zsh
 brew install rbenv ruby-build
 rbenv install -l
 rbenv install 2.2.2
+rbenv global 2.2.2
+```
+
+```
+gem install bundle
+```
+
+### brew cask
+
+```
+brew install caskroom/cask/brew-cask
+brew cask install gyazo skype dropbox slack dash night-owl
 ```
 
 ## Misc
@@ -42,5 +54,3 @@ rbenv install 2.2.2
 ### Google Chrome
 
 https://www.google.co.jp/chrome
-
-### Gyazo
