@@ -45,7 +45,7 @@ gem install bundle
 
 ```
 brew install caskroom/cask/brew-cask
-brew cask install gyazo skype dropbox slack dash night-owl virtualbox atom
+brew cask install gyazo skype dropbox slack dash night-owl virtualbox atom tunnelblick
 ```
 
 ## dotfiles
