@@ -58,8 +58,8 @@ chsh # set for /usr/bin/zsh
 sudo apt-get install build-essential libssl-dev ruby rbenv
 git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
 rbenv install -l
-rbenv install 2.1.5
-rbenv global 2.1.5
+rbenv install 2.1.6
+rbenv global 2.1.6
 ```
 
 ```
