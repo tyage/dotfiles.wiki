@@ -5,7 +5,7 @@
 # SSH Keygen
 
 ```
-ssh-keygen -t RSA -c "machine name"
+ssh-keygen -t rsa -C "machine name"
 ```
 
 # Setup for appearance
