@@ -5,7 +5,7 @@
 ## Install packages
 
 ```
-apm install emmet file-icons video-player vim-mode color-picker linter
+apm install emmet file-icons video-player vim-mode color-picker linter atom-beautify
 ```
 
 ## edit keymap
