@@ -66,6 +66,13 @@ rbenv global 2.1.6
 gem install bundle
 ```
 
+## golang, peco
+
+```
+sudo apt-get install golang
+go get github.com/peco/peco/cmd/peco
+```
+
 # dotfiles
 
 <https://github.com/tyage/dotfiles>
