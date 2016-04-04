@@ -19,7 +19,7 @@ ssh-keygen -t rsa -C "machine name"
 ## Install packages
 
 ```
-brew install git tig vim wireshark p7zip node wget nginx peco
+brew install git tig vim wireshark p7zip node wget nginx peco zsh
 ```
 
 ### zsh
