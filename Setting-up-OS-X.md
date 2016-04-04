@@ -13,7 +13,7 @@ ssh-keygen -t rsa -C "machine name"
 <http://brew.sh/>
 
 ```
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
 ## Install packages
