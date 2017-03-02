@@ -32,12 +32,21 @@ Add mozc to input source
 sudo apt-get install software-properties-common git tig p7zip-full wireshark libreadline-dev
 ```
 
+## Language
+
+```
+sudo apt-get install language-pack-id
+sudo dpkg-reconfigure locales
+```
+
 ## neovim
 
 ```
 sudo add-apt-repository ppa:neovim-ppa/stable
-sudo apt-get update
-sudo apt-get install neovim
+sudo apt update
+sudo apt install neovim
+sudo apt install python3-pip
+pip3 install neovim
 ```
 
 ## nginx, apache2
