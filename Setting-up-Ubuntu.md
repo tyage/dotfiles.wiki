@@ -32,13 +32,6 @@ Add mozc to input source
 sudo apt-get install software-properties-common git tig p7zip-full wireshark libreadline-dev
 ```
 
-## Language
-
-```
-sudo apt-get install language-pack-id
-sudo dpkg-reconfigure locales
-```
-
 ## neovim
 
 ```
