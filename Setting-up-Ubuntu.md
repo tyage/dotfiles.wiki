@@ -29,7 +29,15 @@ Add mozc to input source
 # Install packages
 
 ```
-sudo apt-get install git tig neovim p7zip-full wireshark libreadline-dev
+sudo apt-get install software-properties-common git tig p7zip-full wireshark libreadline-dev
+```
+
+## neovim
+
+```
+sudo add-apt-repository ppa:neovim-ppa/stable
+sudo apt-get update
+sudo apt-get install neovim
 ```
 
 ## nginx, apache2
