@@ -29,7 +29,7 @@ Add mozc to input source
 # Install packages
 
 ```
-sudo apt-get install git tig vim p7zip-full wireshark libreadline-dev
+sudo apt-get install git tig neovim p7zip-full wireshark libreadline-dev
 ```
 
 ## nginx, apache2
