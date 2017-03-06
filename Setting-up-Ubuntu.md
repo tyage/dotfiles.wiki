@@ -79,6 +79,9 @@ gem install bundle
 ## golang, peco
 
 ```
+sudo apt install golang
+mkdir ~/.gopath/bin
+export GOPATH=~/.gopath
 curl https://glide.sh/get | sh
 git clone https://github.com/peco/peco
 glide install
