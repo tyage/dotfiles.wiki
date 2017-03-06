@@ -85,6 +85,7 @@ export GOPATH=~/.gopath
 curl https://glide.sh/get | sh
 git clone https://github.com/peco/peco
 glide install
+go build cmd/peco/peco.go
 ```
 
 # dotfiles
