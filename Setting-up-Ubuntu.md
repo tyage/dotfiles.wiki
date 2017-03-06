@@ -83,6 +83,9 @@ mkdir bin
 cd bin
 wget https://github.com/peco/peco/releases/download/v0.5.0/peco_linux_amd64.tar.gz
 tar zxvf peco_linux_amd64.tar.gz
+mv peco_linux_amd64/peco ./
+rm -rf peco_linux_amd64
+rm peco_linux_amd64.tar.gz
 ```
 
 # dotfiles
