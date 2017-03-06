@@ -79,14 +79,10 @@ gem install bundle
 ## golang, peco
 
 ```
-sudo add-apt-repository ppa:jonathonf/golang-1.7
-sudo apt install golang-1.7
-mkdir ~/.gopath/bin
-export GOPATH=~/.gopath
-curl https://glide.sh/get | sh
-git clone https://github.com/peco/peco
-glide install
-go build cmd/peco/peco.go
+mkdir bin
+cd bin
+wget https://github.com/peco/peco/releases/download/v0.5.0/peco_linux_amd64.tar.gz
+tar zxvf peco_linux_amd64.tar.gz
 ```
 
 # dotfiles
