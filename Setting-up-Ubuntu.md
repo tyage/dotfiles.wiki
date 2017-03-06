@@ -1,6 +1,6 @@
 # System information
 
-- OS: ubuntu 14.04.2
+- OS: ubuntu 16.04.2
 
 # SSH Keygen
 
@@ -79,8 +79,9 @@ gem install bundle
 ## golang, peco
 
 ```
-sudo apt-get install golang
-go get github.com/peco/peco/cmd/peco
+curl https://glide.sh/get | sh
+git clone https://github.com/peco/peco
+glide install
 ```
 
 # dotfiles
