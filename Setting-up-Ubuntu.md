@@ -79,7 +79,8 @@ gem install bundle
 ## golang, peco
 
 ```
-sudo apt install golang
+sudo add-apt-repository ppa:jonathonf/golang-1.7
+sudo apt install golang-1.7
 mkdir ~/.gopath/bin
 export GOPATH=~/.gopath
 curl https://glide.sh/get | sh
