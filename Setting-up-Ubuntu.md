@@ -114,6 +114,7 @@ bundle install --path=vendor/bundle
 ```
 wget https://gist.githubusercontent.com/tyage/52b8b65e6c4cc0adf1fd/raw/mikutter.desktop
 chmod +x mikutter.desktop
+mv mikutter.desktop /.local/share/applications
 ```
 
 ### plugin
