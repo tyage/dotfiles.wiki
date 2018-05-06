@@ -125,6 +125,7 @@ git clone https://github.com/toshia/mikustore.git
 git clone git://github.com/toshia/mikutter-sub-parts-client.git
 git clone git://github.com/toshia/toshi_a_store.git
 git clone https://github.com/moguno/mikutter-subparts-image.git
+git clone https://github.com/toshia/twitter_api_keys # edit CS/CK
 mkdir -p ~/.mikutter/plugin; touch ~/.mikutter/plugin/display_requirements.rb
 ```
 
