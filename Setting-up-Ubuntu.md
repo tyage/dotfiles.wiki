@@ -251,3 +251,9 @@ UserConfig::extract_tabs:
 ```
 sudo apt-get install python-gpgme
 ```
+
+## Install drivers
+
+```
+sudo ubuntu-drivers autoinstall
+```
