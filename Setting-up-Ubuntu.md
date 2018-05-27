@@ -105,6 +105,7 @@ rm peco_linux_amd64.tar.gz
 ## Mikutter
 
 ```
+sudo apt install libidn11-dev
 git clone git://toshia.dip.jp/mikutter.git
 bundle install --path=vendor/bundle
 ```
