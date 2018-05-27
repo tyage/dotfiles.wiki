@@ -106,6 +106,7 @@ rm peco_linux_amd64.tar.gz
 
 ```
 sudo apt install libidn11-dev
+gem install gtk2
 git clone git://toshia.dip.jp/mikutter.git
 bundle install --path=vendor/bundle
 ```
