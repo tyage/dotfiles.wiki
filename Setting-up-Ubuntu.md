@@ -1,11 +1,11 @@
 # System information
 
-- OS: ubuntu 16.04.2
+- OS: ubuntu 24.04.2
 
 # SSH Keygen
 
 ```
-ssh-keygen -t rsa -C "machine name"
+ssh-keygen -t ed25519 -C "machine name"
 ```
 
 # Setup for appearance
