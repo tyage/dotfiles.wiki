@@ -35,11 +35,7 @@ sudo apt-get install software-properties-common git tig p7zip-full wireshark lib
 ## neovim
 
 ```
-sudo add-apt-repository ppa:neovim-ppa/stable
-sudo apt update
-sudo apt install neovim
-sudo apt install python3-pip
-pip3 install neovim
+sudo snap install nvim --classic
 ```
 
 ## nginx, apache2
@@ -65,11 +61,7 @@ chsh # set for /usr/bin/zsh
 ## ruby, rbenv
 
 ```
-sudo apt-get install build-essential libssl-dev ruby rbenv
-git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
-rbenv install -l
-rbenv install 2.1.6
-rbenv global 2.1.6
+sudo snap install --classic
 ```
 
 ```
@@ -79,13 +71,7 @@ gem install bundle
 ## golang, peco
 
 ```
-mkdir bin
-cd bin
-wget https://github.com/peco/peco/releases/download/v0.5.0/peco_linux_amd64.tar.gz
-tar zxvf peco_linux_amd64.tar.gz
-mv peco_linux_amd64/peco ./
-rm -rf peco_linux_amd64
-rm peco_linux_amd64.tar.gz
+sudo snap install peco
 ```
 
 # dotfiles
