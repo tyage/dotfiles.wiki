@@ -8,10 +8,6 @@
 ssh-keygen -t ed25519 -C "machine name"
 ```
 
-# Setup for appearance
-
-![](http://i.gyazo.com/b72f31632bd0be5776221c43687afe84.png)
-
 # Setup for japanese input
 
 ```
@@ -29,7 +25,7 @@ Add mozc to input source
 # Install packages
 
 ```
-sudo apt-get install software-properties-common git tig p7zip-full wireshark libreadline-dev
+sudo apt-get install software-properties-common git tig p7zip-full
 ```
 
 ## neovim
@@ -38,24 +34,17 @@ sudo apt-get install software-properties-common git tig p7zip-full wireshark lib
 sudo snap install nvim --classic
 ```
 
-## nginx, apache2
-
-```
-sudo apt-get install nginx apache2
-```
-
-### Stop auto start
-
-```
-sudo update-rc.d -f nginx disable
-sudo update-rc.d -f apache2 disable
-```
-
 ## zsh
 
 ```
 sudo apt-get install zsh
 chsh # set for /usr/bin/zsh
+```
+
+## mise
+
+```bash
+curl https://mise.run | sh
 ```
 
 ## ruby, rbenv
@@ -72,6 +61,13 @@ gem install bundle
 
 ```
 sudo snap install peco
+```
+
+## ghq
+
+```
+mise install ghq
+mise use ghq
 ```
 
 # dotfiles
