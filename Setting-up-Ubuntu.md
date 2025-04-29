@@ -22,6 +22,12 @@ Add mozc to input source
 
 <https://wiki.ubuntulinux.jp/UbuntuTips/Desktop/HowToSetCapsLockAsCtrl>
 
+# Set locale
+
+```
+sudo locale-gen ja_JP.UTF-8
+```
+
 # Install packages
 
 ```
